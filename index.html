@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KILANGI</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="script.js" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-left">
+          <button class="nav-icon" aria-label="Menu">☰</button>
+          <a href="#" class="nav-link">ENGAGEMENT</a>
+          <a href="#" class="nav-link">WEDDING</a>
+          <a href="#" class="nav-link">FINE JEWELRY</a>
+        </div>
+
+        <div class="nav-logo">
+          <h1>KILANGI</h1>
+          <p class="tagline">TIMELESS ELEGANCE</p>
+        </div>
+
+        <div class="nav-right">
+          <button class="nav-icon" aria-label="Search">🔍</button>
+          <button class="nav-icon" aria-label="Account">👤</button>
+          <button class="nav-icon" aria-label="Cart">🛍</button>
+        </div>
+      </div>
+    </nav>
+    <div class="search">
+      <input
+        class="btns"
+        placeholder="Search for Earings"
+        type="text"
+        name=""
+        id=""
+      />
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h2 class="hero-title">
+            Because You Deserve to<br />Feel <em>Timeless</em>
+          </h2>
+          <p class="hero-description">
+            Discover our collection of handcrafted jewelry designed to celebrate
+            every moment of your journey
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary">SHOP ENGAGEMENT</button>
+            <button class="btn btn-secondary">EXPLORE COLLECTION</button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-features">
+        <div class="feature">
+          <span class="feature-icon">💎</span>
+          <span>Lab-Created Diamonds</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">♻️</span>
+          <span>Recycled Metals</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🤝</span>
+          <span>Ethical Sourcing</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🎁</span>
+          <span>Lifetime Warranty</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeless Bestsellers -->
+    <section class="bestsellers">
+      <h2 class="section-title">Explore Our <em>Timeless Bestsellers</em></h2>
+      <div class="filter-tabs">
+        <button class="tab active">All</button>
+        <button class="tab">Rings</button>
+        <button class="tab">Necklaces</button>
+        <button class="tab">Earrings</button>
+        <button class="tab">Bracelets</button>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=400&fit=crop"
+              alt="Solitaire Diamond Ring"
+            />
+            <button class="wishlist-btn">♡</button>
+          </div>
+          <div class="product-info">
+            <h3>Classic Solitaire in 18K White Gold</h3>
+            <p class="product-price">$2,450</p>
+            <button class="btn btn-small">SHOP NOW</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=400&fit=crop"
+              alt="Halo Diamond Ring"
+            />
+            <button class="wishlist-btn">♡</button>
+          </div>
+          <div class="product-info">
+            <h3>Halo Cushion Cut in 18K Rose Gold</h3>
+            <p class="product-price">$3,890</p>
+            <button class="btn btn-small">SHOP NOW</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&h=400&fit=crop"
+              alt="Three Stone Ring"
+            />
+            <button class="wishlist-btn">♡</button>
+          </div>
+          <div class="product-info">
+            <h3>Three Stone Trilogy in 14K Yellow Gold</h3>
+            <p class="product-price">$4,120</p>
+            <button class="btn btn-small">SHOP NOW</button>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn-outline">VIEW FULL COLLECTION</button>
+    </section>
+
+    <!-- Recently Viewed -->
+    <section class="recently-viewed">
+      <h2 class="section-title">Recently Viewed</h2>
+      <div class="product-carousel">
+        <div class="carousel-item">
+          <img
+            src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=200&h=200&fit=crop"
+            alt="Ring 1"
+          />
+          <p>14K Gold Classic Band</p>
+          <span>$1,250</span>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=200&h=200&fit=crop"
+            alt="Ring 2"
+          />
+          <p>18K Rose Gold Halo</p>
+          <span>$2,890</span>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=200&h=200&fit=crop"
+            alt="Ring 3"
+          />
+          <p>Platinum Solitaire</p>
+          <span>$3,450</span>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.unsplash.com/photo-1611591437611-e27bfbf91d5d?w=200&h=200&fit=crop"
+            alt="Ring 4"
+          />
+          <p>14K White Gold Twist</p>
+          <span>$1,890</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personalization Banner -->
+    <section class="personalization-banner">
+      <div class="banner-content">
+        <h2>
+          Make It Extra Special with Personalised<br /><em>Gift Notes</em>
+        </h2>
+        <div class="personalization-grid">
+          <div class="personalization-item">
+            <img
+              src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=300&h=400&fit=crop"
+              alt="Personalized Necklace"
+            />
+            <button class="btn btn-small">I Love You Necklace</button>
+          </div>
+          <div class="personalization-item">
+            <img
+              src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&h=400&fit=crop"
+              alt="Name Bracelet"
+            />
+            <button class="btn btn-small">Name Bracelets</button>
+          </div>
+          <div class="personalization-item">
+            <img
+              src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=300&h=400&fit=crop"
+              alt="Initial Rings"
+            />
+            <button class="btn btn-small">Initial Rings</button>
+          </div>
+          <div class="personalization-item">
+            <img
+              src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=300&h=400&fit=crop"
+              alt="Custom Engravings"
+            />
+            <button class="btn btn-small">Custom Engravings</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="new-arrivals">
+      <div class="split-banner">
+        <div class="banner-half dark-bg">
+          <div class="banner-text">
+            <h3>Winter Love Has<br />Arrived</h3>
+            <p>Shop the collection</p>
+            <button class="btn btn-light">EXPLORE NOW</button>
+          </div>
+        </div>
+        <div class="banner-half light-bg">
+          <div class="banner-text">
+            <h3>Introducing <em>Lab Grown</em><br />Silver and Gold</h3>
+            <p>Sustainable luxury meets timeless design</p>
+            <button class="btn btn-dark">DISCOVER MORE</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="collections">
+      <h2 class="section-title">Explore Our <em>Collections</em></h2>
+      <div class="collection-grid">
+        <div class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=300&h=400&fit=crop"
+            alt="Bridal"
+          />
+          <h3>Bridal</h3>
+        </div>
+        <div class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&h=400&fit=crop"
+            alt="Necklaces"
+          />
+          <h3>Necklaces</h3>
+        </div>
+        <div class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=300&h=400&fit=crop"
+            alt="Earrings"
+          />
+          <h3>Earrings</h3>
+        </div>
+        <div class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=300&h=400&fit=crop"
+            alt="Bracelets"
+          />
+          <h3>Bracelets</h3>
+        </div>
+        <div class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=300&h=400&fit=crop"
+            alt="Rings"
+          />
+          <h3>Rings</h3>
+        </div>
+        <div class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=300&h=400&fit=crop"
+            alt="Gifts"
+          />
+          <h3>Gifts</h3>
+        </div>
+        <div class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=300&h=400&fit=crop"
+            alt="Personalized"
+          />
+          <h3>Personalized</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Celebrations Banner -->
+    <section class="celebrations">
+      <div class="celebration-content">
+        <h2>Gifts That <em>Celebrate</em> Every Moment</h2>
+        <div class="celebration-grid">
+          <div class="celebration-item">
+            <img
+              src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=350&h=250&fit=crop"
+              alt="Anniversary"
+            />
+            <p>For anniversaries and milestones that deserve to shine</p>
+            <button class="btn btn-small">SHOP ANNIVERSARY GIFTS</button>
+          </div>
+          <div class="celebration-item">
+            <img
+              src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=350&h=250&fit=crop"
+              alt="Birthday"
+            />
+            <p>Make their birthday unforgettable with timeless jewelry</p>
+            <button class="btn btn-small">SHOP BIRTHDAY GIFTS</button>
+          </div>
+          <div class="celebration-item">
+            <img
+              src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=350&h=250&fit=crop"
+              alt="Just Because"
+            />
+            <p>Sometimes the best moments are unplanned surprises</p>
+            <button class="btn btn-small">SHOP JUST BECAUSE</button>
+          </div>
+        </div>
+        <button class="btn btn-outline">VIEW ALL GIFT IDEAS</button>
+      </div>
+    </section>
+
+    <!-- Style Guide -->
+    <section class="style-guide">
+      <div class="style-content">
+        <div class="style-text">
+          <p class="style-label">A Guide</p>
+          <h2>Every Shape.<br />Every Sparkle.</h2>
+          <p>
+            From classic round brilliants to unique fancy cuts, each diamond
+            shape tells its own story. Discover which cut speaks to your style
+            and captures your unique brilliance.
+          </p>
+          <button class="btn btn-primary">FIND YOUR STYLE</button>
+        </div>
+        <div class="style-image">
+          <img
+            src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&h=600&fit=crop"
+            alt="Jewelry styling"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Props -->
+    <section class="value-props">
+      <h2 class="section-title">
+        Not Just A Trend. It's<br /><em>The Future.</em>
+      </h2>
+      <p class="section-subtitle">
+        Embrace sustainable luxury without compromise
+      </p>
+
+      <div class="props-grid">
+        <div class="prop-card">
+          <div class="prop-icon">💎</div>
+          <h3>Lab-Grown<br />Diamonds</h3>
+          <p>
+            Identical to mined diamonds in every way, but created sustainably
+          </p>
+        </div>
+        <div class="prop-card">
+          <div class="prop-icon">🌍</div>
+          <h3>Eco-Friendly<br />Choice</h3>
+          <p>Reduce environmental impact while maintaining luxury quality</p>
+        </div>
+        <div class="prop-card">
+          <div class="prop-icon">✨</div>
+          <h3>Exceptional<br />Quality</h3>
+          <p>Every piece is certified and crafted to perfection</p>
+        </div>
+        <div class="prop-card">
+          <div class="prop-icon">📦</div>
+          <h3>Free Shipping<br />& Returns</h3>
+          <p>Complimentary shipping on all orders with easy returns</p>
+        </div>
+        <div class="prop-card">
+          <div class="prop-icon">🔒</div>
+          <h3>Lifetime<br />Warranty</h3>
+          <p>Every purchase protected with our comprehensive warranty</p>
+        </div>
+        <div class="prop-card">
+          <div class="prop-icon">♻️</div>
+          <h3>Recycled<br />Metals</h3>
+          <p>100% recycled gold and platinum in all our designs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <h2 class="section-title">Voices of Our <em>Happy Customer</em></h2>
+      <p class="section-subtitle">
+        See why thousands choose KILANGI for their special moments
+      </p>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-image">
+            <img
+              src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=300&h=300&fit=crop"
+              alt="Customer review"
+            />
+          </div>
+          <div class="stars">★★★★★</div>
+          <h4>So Good!</h4>
+          <p>
+            "The quality exceeded my expectations. The ring is absolutely
+            stunning and my fiancée couldn't be happier!"
+          </p>
+          <span class="customer-name">— SARAH M.</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-image">
+            <img
+              src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&h=300&fit=crop"
+              alt="Customer review"
+            />
+          </div>
+          <div class="stars">★★★★★</div>
+          <h4>So Good!</h4>
+          <p>
+            "Beautiful craftsmanship and amazing customer service. I'll
+            definitely be back for more pieces!"
+          </p>
+          <span class="customer-name">— MICHAEL R.</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-image">
+            <img
+              src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=300&h=300&fit=crop"
+              alt="Customer review"
+            />
+          </div>
+          <div class="stars">★★★★★</div>
+          <h4>So Good!</h4>
+          <p>
+            "Love that they use sustainable materials. The necklace is gorgeous
+            and I feel good wearing it."
+          </p>
+          <span class="customer-name">— EMMA L.</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-image">
+            <img
+              src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=300&h=300&fit=crop"
+              alt="Customer review"
+            />
+          </div>
+          <div class="stars">★★★★★</div>
+          <h4>So Good!</h4>
+          <p>
+            "The personalization service is incredible. Made my gift extra
+            special and meaningful."
+          </p>
+          <span class="customer-name">— DAVID K.</span>
+        </div>
+      </div>
+
+      <button class="btn btn-outline">READ MORE REVIEWS</button>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-badges">
+      <div class="badge">
+        <div class="badge-icon">🏆</div>
+        <p>5-Year<br />Guarantee</p>
+      </div>
+      <div class="badge">
+        <div class="badge-icon">🚚</div>
+        <p>Free Shipping<br />& Returns</p>
+      </div>
+      <div class="badge">
+        <div class="badge-icon">💯</div>
+        <p>100% Authentic<br />Guaranteed</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <h2>KILANGI</h2>
+            <p>
+              Kilangi Jewellery is a premium brand specializing in exquisite
+              silver and gold jewellery. Known for its timeless elegance and
+              fine craftsmanship, Kilangi offers a curated collection of
+              traditional and contemporary designs perfect for every occasion.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>OUR ONLINE SHOP</h4>
+              <a href="#">Engagement Rings</a>
+              <a href="#">Wedding Bands</a>
+              <a href="#">Fine Jewelry</a>
+              <a href="#">Gift Ideas</a>
+              <a href="#">New Arrivals</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>NEED HELP?</h4>
+              <a href="#">Contact Us</a>
+              <a href="#">FAQs</a>
+              <a href="#">Shipping Info</a>
+              <a href="#">Returns</a>
+              <a href="#">Size Guide</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>ACCOUNT</h4>
+              <a href="#">My Account</a>
+              <a href="#">Order History</a>
+              <a href="#">Wishlist</a>
+              <a href="#">Track Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Pinterest">📌</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+          <p class="copyright">© 2024 Kilangi. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
